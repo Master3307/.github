@@ -1,0 +1,94 @@
+name: Bug report
+description: Something doesn't work the way it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this!
+        **Security problem?** Please don't post it here. Report it privately, see the
+        [security policy](https://github.com/Master3307/.github/blob/main/.github/SECURITY.md).
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: A clear description of the problem.
+      placeholder: When I tap "Export", the app closes.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The exact steps, so I can see it happen myself.
+      placeholder: |
+        1. Open …
+        2. Tap / click …
+        3. See the error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: App or release version, or the commit you built from. "Latest" isn't a version.
+      placeholder: 1.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Device, system and browser
+      description: Whatever applies.
+      placeholder: Pixel 8, Android 16 · Windows 11, Firefox 146 · CachyOS
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Only once so far
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error messages or logs
+      description: Paste them here. They are formatted as code automatically. Remove personal data first.
+      render: shell
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, files or anything else
+      description: |
+        Drag files in here. For files with location data (GPX, KML, …) remove or blur home and work
+        locations before sharing.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I searched the existing issues (open and closed) and this hasn't been reported yet.
+          required: true
+        - label: I'm using the latest version, or I've said above why I can't.
+          required: true
+        - label: I removed passwords, tokens and other personal data from everything I attached.
+          required: true

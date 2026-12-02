@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or help
+    url: https://discord.gg/px86PYjcyB
+    about: Ask on Discord. Issues are for bugs and feature requests.
+  - name: Security problem
+    url: https://github.com/Master3307/.github/blob/main/.github/SECURITY.md
+    about: Please report security problems privately, never in a public issue.

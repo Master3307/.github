@@ -1,0 +1,61 @@
+name: Feature request
+description: An idea for something new, or a change to how something works.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Please describe the **problem** first. There may be a simpler way to
+        solve it than the first solution that comes to mind.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: What are you trying to do, and what gets in the way today?
+      placeholder: I want to compare two rides, but I have to switch back and forth between them.
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How could it work? Sketches and examples from other apps are welcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Workarounds or alternatives you've considered
+
+  - type: dropdown
+    id: importance
+    attributes:
+      label: How important is this for you?
+      options:
+        - Nice to have
+        - It would make the project much better for me
+        - I can't use the project without it
+    validations:
+      required: true
+
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you like to help build it?
+      options:
+        - No, just the idea
+        - Yes, I'd like to open a pull request
+        - Yes, I can help test it
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I searched the existing issues (open and closed) and this hasn't been suggested yet.
+          required: true
